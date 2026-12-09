@@ -1,5 +1,5 @@
 context:
-  version: "3.20.0"
+  version: "3.20.1"
 
 package:
   name: panache
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/jolars/panache/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 081168a9cd0bcc66c48c0090216528703e41ce5747121a42628123879cf7d55c
+  sha256: 57a597b0be97cb947d816d7bd19749dddf1264271ce04c0d68181068fad06062
 
 build:
   number: 0
